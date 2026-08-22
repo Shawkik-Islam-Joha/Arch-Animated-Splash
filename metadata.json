@@ -1,0 +1,17 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "your-email@example.com",
+                "Name": "Joha"
+            }
+        ],
+        "Description": "A simple Arch Linux inspired Plasma splash screen.",
+        "Id": "arch-animated-splash",
+        "License": "GPL-3.0-or-later",
+        "Name": "Arch Animated Splash",
+        "Version": "1.0",
+        "Website": "https://github.com/yourusername/my-plasma-splash"
+    }
+}
